@@ -50,7 +50,13 @@ I’m **JumperBhop**, also known as **Cod2jumper**. My projects revolve around m
 | Movement and gameplay systems | Automation and workflow tools |
 | Custom maps and game assets | Community-focused content |
 
-**Technologies:** `C#` · `JavaScript` · `TypeScript` · `CounterStrikeSharp` · `Git`
+### Tech stack
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![CounterStrikeSharp](https://img.shields.io/badge/CounterStrikeSharp-EA8A20?style=for-the-badge&logo=counterstrike&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## Beyond the game
 
