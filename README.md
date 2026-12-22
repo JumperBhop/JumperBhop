@@ -1,16 +1,61 @@
-## Hi there 👋
+<div align="center">
+  <img src="profile-banner.svg" alt="JumperBhop — game modding, server tools and creative tech" width="100%" />
+  <br />
+  <a href="https://github.com/JumperBhop?tab=repositories"><b>Explore repositories</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@TekkCenter"><b>Tekk Center on YouTube</b></a>
+</div>
 
-<!--
-**JumperBhop/JumperBhop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Building for players, not just for the code
 
-Here are some ideas to get you started:
+I’m **JumperBhop**, also known as **Cod2jumper**. My projects revolve around multiplayer games, custom server experiences and tools that make gameplay more interesting. From movement telemetry in Counter-Strike 2 to game-mode plugins and map scripting, I enjoy turning ideas into something players can actually use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 / FL-StrafeMaster</h3>
+      <p>Movement statistics for CS2: speed, gain, sync and jump data displayed directly in chat.</p>
+      <p><code>C#</code> <code>CounterStrikeSharp</code> <code>Movement</code></p>
+      <p><a href="https://github.com/JumperBhop/FL-StrafeMaster"><b>View repository →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 / FlHideAndSeek</h3>
+      <p>A custom Hide &amp; Seek game mode plugin for CS2 servers, with gameplay mechanics and configurable behavior.</p>
+      <p><code>CounterStrikeSharp</code> <code>Game modes</code></p>
+      <p><a href="https://github.com/JumperBhop/FlHideAndSeek"><b>View repository →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 / BongZilla-Map</h3>
+      <p>Map scripting project for BongZilla.</p>
+      <p><code>JavaScript</code> <code>Map scripting</code></p>
+      <p><a href="https://github.com/JumperBhop/BongZilla-Map"><b>View repository →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 / CS2 Retakes Allocator</h3>
+      <p>Fork of an advanced equipment allocation plugin for B3none/cs2-retakes.</p>
+      <p><code>C#</code> <code>CS2</code> <code>Fork</code></p>
+      <p><a href="https://github.com/JumperBhop/cs2-retakes-allocator"><b>View fork →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+## Focus areas
+
+| Game development & modding | Tooling & creative projects |
+| :--- | :--- |
+| Multiplayer game modes | Server-side scripting |
+| Movement and gameplay systems | Automation and workflow tools |
+| Custom maps and game assets | Community-focused content |
+
+**Technologies:** `C#` · `JavaScript` · `TypeScript` · `CounterStrikeSharp` · `Git`
+
+## Beyond the game
+
+[Tekk Center](https://www.youtube.com/@TekkCenter) is my Hardtekk YouTube channel, sharing music and connecting with the scene.
+
+---
+
+<div align="center"><sub>JumperBhop · Gaming, development & creative technology</sub></div>
