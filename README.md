@@ -48,6 +48,14 @@ I’m **JumperBhop**, also known as **Cod2jumper**. My projects revolve around m
       <p><a href="https://github.com/JumperBhop/cs2-retakes-allocator"><b>View fork →</b></a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>05 / Map-Werkstatt</h3>
+      <p>German Quake 3 map editor where Claude and GPT help build, with 157 ready-made models and one-click testing with RTX ray tracing.</p>
+      <p><code>TypeScript</code> <code>Level editor</code> <code>RTX Remix</code></p>
+      <p><a href="https://github.com/JumperBhop/map-werkstatt"><b>View repository →</b></a></p>
+    </td>
+  </tr>
 </table>
 
 ## Focus areas
