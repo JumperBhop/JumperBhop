@@ -9,6 +9,14 @@
 
 I’m **JumperBhop**, also known as **Cod2jumper**. My projects revolve around multiplayer games, custom server experiences and tools that make gameplay more interesting. From movement telemetry in Counter-Strike 2 to game-mode plugins and map scripting, I enjoy turning ideas into something players can actually use.
 
+## Latest release
+
+<a href="https://github.com/JumperBhop/map-werkstatt">
+  <img src="https://raw.githubusercontent.com/JumperBhop/map-werkstatt/main/docs/bilder/banner.jpg" alt="Map-Werkstatt, a German Quake 3 map editor with AI building and RTX" width="100%" />
+</a>
+
+**[Map-Werkstatt](https://github.com/JumperBhop/map-werkstatt)**: a German Quake 3 map editor where Claude and GPT help build, with 157 ready-made models and one-click testing with RTX ray tracing.
+
 ## Selected work
 
 <table>
